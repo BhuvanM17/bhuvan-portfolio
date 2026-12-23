@@ -519,6 +519,10 @@
   background: #dbc9ba;
   color: #382c25;
 }
+.art-voice {
+  background: #d7d0e7;
+  color: #2d2340;
+}
 .diagram-label {
   font-size: 9px;
   align-self: start;

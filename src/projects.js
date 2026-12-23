@@ -1,6 +1,18 @@
 export const github = "https://github.com/BhuvanM17";
 export const projects = [
   {
+    name: "Voice AI Playground",
+    category: "AI applications",
+    kind: "Voice agent demo",
+    repo: "voice-ai-playground",
+    liveUrl: "https://voice-ai-playground-omega.vercel.app/",
+    description:
+      "Try two simulated voice agents for fitness studio appointments and catering enquiries. Speak or type, follow the live transcript, and export validated enquiry details as JSON.",
+    tech: ["JavaScript", "Web Speech API", "FastAPI", "Gemini (optional)"],
+    visual: "voice",
+    code: ["speak or type", "validate", "export JSON"],
+  },
+  {
     name: "InterviewGraph",
     category: "AI applications",
     kind: "AI practice tool",

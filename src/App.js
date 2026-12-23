@@ -205,6 +205,12 @@ function ProjectArt({ project }) {
             <br />
             With direction.
           </>
+        ) : project.visual === "voice" ? (
+          <>
+            Speak or type.
+            <br />
+            Capture the details.
+          </>
         ) : (
           <>
             Conversation

@@ -94,7 +94,21 @@ test("features InterviewGraph and links client work to its live website", () => 
     "href", "https://www.weekendpayana.com/",
   );
   expect(within(weekend).queryByRole("link", { name: /source/i })).not.toBeInTheDocument();
-  expect(screen.getByText("08 projects")).toBeInTheDocument();
+  expect(screen.getByText("09 projects")).toBeInTheDocument();
+});
+
+test("features Voice AI Playground and links to its live demo", () => {
+  render(<App />);
+  const recentWork = screen.getByRole("link", { name: /recent work/i });
+  expect(recentWork).toHaveTextContent("VOICE AI PLAYGROUND");
+
+  fireEvent.click(screen.getByRole("button", { name: "AI applications" }));
+  const card = screen
+    .getByRole("heading", { name: "Voice AI Playground" })
+    .closest("article");
+  expect(
+    within(card).getByRole("link", { name: "View Voice AI Playground website" }),
+  ).toHaveAttribute("href", "https://voice-ai-playground-omega.vercel.app/");
 });
 
 test("web application filter isolates client work and restores AI projects", () => {
